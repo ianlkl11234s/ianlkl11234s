@@ -31,15 +31,24 @@ spatial and intelligence analysis.
 
 ---
 
-## Mini Taiwan 系列 / Taiwan Open Data Products
+## Main project / 主要作品
 
-從一個學習專案開始，逐步發展成一組從資料收集、分析到視覺化的台灣開放資料作品。
+### [Mini Taiwan Pulse](https://github.com/ianlkl11234s/mini-taiwan-pulse)
 
-Starting as a learning project, this has grown into a collection of Taiwan open-data work spanning collection, analysis, and visualization.
+<p align="center">
+  <a href="https://mini-taiwan-pulse.itsmigu.com">
+    <img src="assets/mini-taiwan-pulse-layers.png" alt="Mini Taiwan Pulse nationwide map with transport, road, vessel, and infrastructure layers" width="100%">
+  </a>
+</p>
 
-[![Mini Taiwan Pulse: an overview of Taiwan's live movement and infrastructure](https://raw.githubusercontent.com/ianlkl11234s/mini-taiwan-pulse/master/docs/images/all-layers-facilities.png)](https://mini-taiwan-pulse.itsmigu.com)
+*在同一張地圖探索交通、道路、船舶與地理底圖。 / Explore mobility, roads, vessels, and base geography together.*
 
-### [mini-taiwan-pulse](https://github.com/ianlkl11234s/mini-taiwan-pulse)
+<p align="center">
+  <a href="https://mini-taiwan-pulse.itsmigu.com"><img src="assets/mini-taiwan-pulse-water.png" alt="Mini Taiwan Pulse water and river layers across western Taiwan" width="49%"></a>
+  <a href="https://mini-taiwan-pulse.itsmigu.com"><img src="assets/mini-taiwan-pulse-monitor.png" alt="Mini Taiwan Pulse Monitor beta with a map and information panels" width="49%"></a>
+</p>
+
+*左：以流域、河川、灌排與水利設施脈絡檢視空間資料。右：Monitor BETA 將地圖脈絡與可選取的資訊來源並置，供持續觀察與探索。*
 
 在同一張地圖上，可以看見公車如何穿過城市、船舶駛向哪裡、航班如何飛越台灣；也能把農田、水庫、實價登錄、基礎建設、衛星雲圖與警報放在同一個視野中。
 
@@ -49,101 +58,43 @@ On one map, see buses moving through cities, vessels crossing surrounding waters
 
 Mini Taiwan Pulse continuously brings together heterogeneous sources with different update cycles. It places official PLA activity areas—not precise flight tracks—CWA weather-satellite imagery, and event data in a replayable temporal context to form traceable situation leads for understanding what is happening across Taiwan. The Monitor experience is still being developed and validated.
 
+## Selected work / 精選作品
+
 ### [mini-taiwan-learning-project](https://github.com/ianlkl11234s/mini-taiwan-learning-project)
 
-把日期與時間往前推進，就能在地圖上看見列車如何沿著台灣鐵路網前行：從站點出發、穿過路線，抵達下一站。
+把日期與時間往前推進，就能在地圖上看見列車如何沿著台灣鐵路網前行；真實時刻表、路線與時間篩選，讓靜態資料變成可重播的運行畫面。
 
-它以真實時刻表驅動列車位置模擬，結合路線、城市與時間篩選，以及 2D／3D 地圖、列車跟隨與趨勢圖，讓原本靜態的時刻表變成可重播、可探索的鐵路運行畫面。
-
-Move the date and clock forward to see trains travel across Taiwan's rail network—from one station, along a route, to the next.
-
-The project uses real timetables to simulate train positions, with route, city, and time filters, 2D/3D map views, train following, and trend charts. It turns a static schedule into an explorable, replayable view of rail operations.
+Move the date and clock forward to follow timetable-driven train movements across Taiwan's rail network, turning a static schedule into an explorable replay.
 
 ### [mini-taiwan-info](https://github.com/ianlkl11234s/mini-taiwan-info)
 
-從一個主題出發，先看它在全台 22 個縣市如何分布，再點進單一縣市，理解數字背後的在地差異。
+從全台 22 個縣市的比較出發，再深入單一地方，理解一個開放資料主題如何在不同地區呈現差異。
 
-這是一個把縣市開放資料整理成比較脈絡的互動儀錶板；它讓使用者不只查一筆資料，而能在全台尺度與地方尺度之間來回探索。
-
-Start with a topic, see how it is distributed across Taiwan's 22 cities and counties, then drill into one place to understand the local variation behind the numbers.
-
-This interactive dashboard organizes city and county open data into a comparative context, moving between nationwide patterns and local detail rather than treating every dataset as an isolated lookup.
-
-## 單主題視覺化 / Focused Visualizations
-
-從單一資料源出發，探索資料的結構、動態與視覺敘事可能。
-
-Each project starts with a focused data source and explores its structure, movement, and visual storytelling potential.
-
-### [flight-arc-graph](https://github.com/ianlkl11234s/flight-arc-graph)
-
-一條條航線從機場升起、交會、離開，把原本看不見的空中移動畫成一張會流動的圖。
-
-專案以 138 座機場與 41,766 筆航班軌跡為素材，從真實飛行資料中尋找航網結構與移動節奏，並將它們轉化為生成式視覺化。
-
-Routes rise from airports, intersect, and fade away, turning otherwise invisible movement through the air into a flowing map.
-
-Using 41,766 trajectories across 138 airports, the project looks for structure and rhythm in real flight data and translates them into a generative visualization.
-
-### [tw-ship-viz](https://github.com/ianlkl11234s/tw-ship-viz)
-
-從台灣海岸向外看，AIS 訊號讓海面上的船舶不再只是看不見的航線，而是持續變動的移動網絡。
-
-專案聚焦台灣周邊海域的船舶動態，將位置資料轉為能夠閱讀、比較與探索的海上視覺脈絡。
-
-Looking outward from Taiwan's coast, AIS signals turn unseen routes at sea into a changing network of vessel movement.
-
-The project focuses on vessel dynamics around Taiwan, transforming position data into a maritime context that can be read, compared, and explored.
-
-### [satellite-arc](https://github.com/ianlkl11234s/satellite-arc)
-
-抬頭看天空時，地圖上的軌道也在移動：衛星繞行、交錯，並在地球與太陽系的尺度上展開。
-
-它在瀏覽器中即時計算約 67,000 筆 TLE 軌道資料，結合 3D 衛星追蹤與太陽系模擬，讓龐大的軌道資料成為可探索的空間畫面。
-
-Look up at the sky and the orbits on the map move too: satellites circle, intersect, and unfold across Earth and the solar system.
-
-The project calculates roughly 67,000 TLEs in the browser, combining 3D satellite tracking with solar-system simulation to make orbital data spatially explorable.
-
-### [taiwan-weather-timelapse](https://github.com/ianlkl11234s/taiwan-weather-timelapse)
-
-把時間軸拉過去，一個月的溫度、濕度與氣壓變化便在台灣上空推進，讓天氣不只是一個瞬間數值。
-
-專案將網格化氣象資料整理成可播放的時間序列，幫助觀察不同氣象要素如何在時間與空間中一起變化。
-
-Scrub through time and a month of temperature, humidity, and pressure shifts across Taiwan, making weather more than a single momentary reading.
-
-The project turns gridded weather data into a playable time series for observing how multiple atmospheric variables change together through time and space.
-
-## GIS 基礎設施 / GIS Infrastructure
+Compare an open-data topic across Taiwan's 22 cities and counties, then drill into one place to understand the local variation behind the numbers.
 
 ### [gis-data-collectors](https://github.com/ianlkl11234s/gis-data-collectors)
 
-地圖上的即時畫面，從來不是一個 API 回應就能完成；它需要持續收集、整理、保存與檢查不同格式的資料。
+持續收集、整理與保存 TDX、AIS、CWA、OpenSky 等不同格式的資料，為回放、空間分析與互動視覺化建立可追溯的資料基礎。
 
-這組資料管線將 TDX、AIS、CWA 與 OpenSky 等即時與地理資料持續寫入 Supabase 與 S3，為上層的回放、空間分析與互動視覺化建立可追溯的資料基礎。
+Continuously collect, normalize, and preserve data from sources such as TDX, AIS, CWA, and OpenSky, creating a traceable foundation for replay, spatial analysis, and interactive visualization.
 
-The live view on a map is never just one API response. It depends on continuously collecting, normalizing, storing, and checking data in many formats.
+### [flight-arc-graph](https://github.com/ianlkl11234s/flight-arc-graph)
 
-These pipelines ingest real-time and geospatial data from sources including TDX, AIS, CWA, and OpenSky into Supabase and S3, creating a traceable foundation for replay, spatial analysis, and interactive visualization.
+將 138 座機場、41,766 筆真實航班軌跡畫成會流動的航網，讓空中的移動模式變得可見。
 
-## AI Automation 探索 / AI Automation Experiments
+Turn 41,766 real flight trajectories across 138 airports into a flowing flight network that makes patterns in the air visible.
 
-每個專案都讓 AI-assisted 與 agentic workflows 參與研究、分析、設計與開發；
-我負責界定問題、選擇資料來源、驗證結果與產品判斷。
+### [satellite-arc](https://github.com/ianlkl11234s/satellite-arc)
 
-Every project uses AI-assisted and agentic workflows across research, analysis, design, and development.
-I remain responsible for problem framing, source selection, result validation, and product decisions.
+在瀏覽器中即時計算約 67,000 筆 TLE 軌道資料，將衛星追蹤與太陽系模擬轉成可探索的 3D 空間畫面。
 
-### [dev-orchestrator](https://github.com/ianlkl11234s/dev-orchestrator)
+Calculate roughly 67,000 TLEs in the browser and turn satellite tracking and solar-system simulation into an explorable 3D spatial scene.
 
-當多個資料專案同時推進時，真正困難的不只是寫程式，而是讓每個環境、服務與工作上下文都能被有秩序地接續。
+## How I build / 工作方式
 
-這是一個管理本地多專案開發環境並整合 Claude MCP 的實驗，探索如何讓 AI agent 在清楚的工具邊界與專案脈絡中協助開發工作。
+每個專案都讓 AI-assisted 與 agentic workflows 參與研究、分析、設計與開發；我負責界定問題、選擇資料來源、驗證結果與產品判斷。也在 [dev-orchestrator](https://github.com/ianlkl11234s/dev-orchestrator) 探索多專案開發環境與 Claude MCP 的協作方式。
 
-When several data projects move forward at once, the challenge is not only writing code—it is keeping environments, services, and working context coherent.
-
-This experiment manages local multi-project development environments with Claude MCP integration, exploring how AI agents can assist development within clear tool boundaries and project context.
+Every project uses AI-assisted and agentic workflows across research, analysis, design, and development. I remain responsible for problem framing, source selection, result validation, and product decisions, and explore multi-project development workflows with Claude MCP in [dev-orchestrator](https://github.com/ianlkl11234s/dev-orchestrator).
 
 ---
 
